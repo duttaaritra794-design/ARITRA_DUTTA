@@ -28,7 +28,7 @@ These projects explore applications of machine learning, predictive modelling, o
 
 ## Technologies & Tools
 
-**Programming:** Python, Java
+**Programming:** Python
 
 **Machine Learning:** Supervised Learning, Random Forest, Support Vector Machines (SVM), Reinforcement Learning, PPO
 
